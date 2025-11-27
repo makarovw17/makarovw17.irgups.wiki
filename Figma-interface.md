@@ -1,0 +1,1 @@
+https://www.figma.com/design/l9moeBIBP9lhX6HV01xejT/%D0%91%D0%B5%D1%80%D0%B5%D1%81%D0%BD%D0%B5%D0%B2%D0%B0-%D0%9B%D0%B0%D0%B1%D0%B0-%D0%A4%D0%B8%D0%B3%D0%BC%D0%B0?node-id=0-1&p=f&t=thdPfn25RmzrdCZO-0
